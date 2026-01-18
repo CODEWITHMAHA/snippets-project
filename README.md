@@ -1,36 +1,118 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Snippets 🧩
 
-## Getting Started
+A **mini Next.js project** created to practice previously learned concepts and explore new topics like **CSR, SSR, and database setup with Prisma**.
 
-First, run the development server:
+This project is part of my **Day 2 Next.js learning journey**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## 📌 Purpose of This Project
+
+The goal of **Snippets** is to:
+
+* Practice core Next.js concepts
+* Understand server-side vs client-side rendering
+* Learn Prisma with SQLite
+* Create and manage code snippets
+
+---
+
+## 📚 Learning Notes (Day 2)
+
+### 1️⃣ What is CSR and SSR in Next.js?
+
+#### 🔹 Server-Side Rendering (SSR)
+
+* Pages and components are rendered on the **server**
+* HTML is sent to the browser
+* Better for SEO and initial load
+
+👉 In **Next.js**, components are **Server Components by default**.
+
+---
+
+#### 🔹 Client-Side Rendering (CSR)
+
+* Rendering happens in the **browser** using JavaScript
+* Used when interactivity, state, or browser APIs are required
+
+---
+
+### 2️⃣ `"use client"` Directive
+
+To convert a **Server Component** into a **Client Component**, we use:
+
+```
+"use client"
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+* Must be written at the **top of the file**
+* Enables use of:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+  * `useState`
+  * `useEffect`
+  * event handlers
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+### 3️⃣ Prisma + SQLite Setup
 
-To learn more about Next.js, take a look at the following resources:
+Prisma is an ORM that helps interact with databases easily.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+In this project:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* **Prisma** is used as the ORM
+* **SQLite** is used as the database (simple & lightweight)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 4️⃣ Snippet Model (Prisma Schema)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The basic Prisma model used in this project:
+
+```
+model Snippet {
+  id    Int    @id @default(autoincrement())
+  title String
+  code  String
+}
+```
+
+This model stores:
+
+* A unique ID
+* Snippet title
+* Code content
+
+---
+
+## 🛠️ Tech Stack
+
+* **Next.js**
+* **React**
+* **Prisma**
+* **SQLite**
+* **JavaScript / TypeScript**
+
+---
+
+## 🎯 What This Project Helps Me Practice
+
+* Server vs Client Components
+* When and why to use `"use client"`
+* Database modeling with Prisma
+* Building small, focused projects for learning
+
+---
+
+## 🚀 Learning Status
+
+This project is still in progress and will be improved as I learn:
+
+* CRUD operations
+* Forms & validation
+* Better UI for snippets
+
+---
+
+✨ *This is a learning-focused mini project built to strengthen my Next.js fundamentals.*
